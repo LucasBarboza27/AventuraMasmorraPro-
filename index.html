@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aventura na Masmorra PRO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⚔️ Aventura na Masmorra PRO</h1>
+
+    <div id="game">
+      <div id="hud">
+        <p>❤️ Vida: <span id="vida">100</span></p>
+        <p>💰 Ouro: <span id="ouro">0</span></p>
+        <p>📈 Fase: <span id="fase">1</span></p>
+      </div>
+
+      <div id="cenario">
+        <p id="mensagem">Você entra na masmorra. Escolha sua ação:</p>
+      </div>
+
+      <div id="acoes">
+        <button id="lutar">⚔️ Lutar</button>
+        <button id="fugir">🏃 Fugir</button>
+        <button id="bau">🗝️ Abrir Baú</button>
+        <button id="descansar">🛏️ Descansar</button>
+      </div>
+
+      <div id="log"></div>
+    </div>
+
+    <audio id="somVitoria" src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_82bfa0c7a7.mp3?filename=success-1-6297.mp3"></audio>
+    <audio id="somDano" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_3f07a7.mp3?filename=punch-or-hit-3-37333.mp3"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
